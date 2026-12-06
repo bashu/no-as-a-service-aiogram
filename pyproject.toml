@@ -1,0 +1,26 @@
+[project]
+name = "no-as-a-service-aiogram"
+version = "0.1.0"
+description = "Telegram bot that gives you a reason to say no"
+readme = "README.md"
+authors = [ { name = "Basil Sh.", email = "basil.shubin@gmail.com" } ]
+requires-python = ">=3.14"
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
+]
+dependencies = [
+  "aiogram>=3.34",
+  "environs>=15.2",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=9.2",
+  "pytest-asyncio>=1.5",
+]
+
+[tool.pytest]
+ini_options.asyncio_default_fixture_loop_scope = "function"
+ini_options.asyncio_mode = "auto"
